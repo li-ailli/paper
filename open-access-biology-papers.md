@@ -1,8 +1,8 @@
 # 开放获取生物学论文清单
 
-> 整理日期：2026-12-08
+> 整理日期：2026-12-14
 >
-> 说明：按主题分组，优先选择 2025 年发表、可通过 DOI / PubMed Central 免费获取全文的研究论文。这里只放链接与元数据，不转载全文。具体许可以出版方文章页为准。
+> 说明：按主题分组，优先选择 2025-2026 年发表、可通过 DOI / PubMed Central 免费获取全文的研究论文。这里只放链接与元数据，不转载全文。具体许可以出版方文章页为准。
 
 ## 一、遗传学与进化
 
@@ -105,6 +105,80 @@
 - **免费全文**：https://pmc.ncbi.nlm.nih.gov/articles/PMC12577406/
 - **许可**：CC BY-NC-ND 4.0（不可改编、不可商用，引用前请核对文章页）
 - **关键词**：肠道干细胞、CBS/H2S、放射损伤、类器官
+
+## 七、蛋白质结构、设计与功能
+
+### 11. AI-enabled alkaline-resistant evolution of protein to apply in mass production
+
+- **作者**：Liqi Kang, Banghao Wu, Bingxin Zhou, et al.
+- **期刊 / 年份**：eLife, 2025, 13: RP102788
+- **DOI**：https://doi.org/10.7554/eLife.102788.3
+- **免费全文**：https://elifesciences.org/articles/102788
+- **许可**：CC BY 4.0（以文章页声明为准）
+- **关键词**：蛋白质工程、AI 蛋白质设计、VHH 抗体、耐碱进化
+
+### 12. Expanding automated multiconformer ligand modeling to macrocycles and fragments
+
+- **作者**：Jessica Flowers, Nathaniel Echols, Galen J. Correy, et al.
+- **期刊 / 年份**：eLife, 2025, 14: RP103797
+- **DOI**：https://doi.org/10.7554/eLife.103797.3
+- **免费全文**：https://elifesciences.org/articles/103797
+- **许可**：CC BY 4.0（以文章页声明为准）
+- **关键词**：蛋白质-配体相互作用、多构象建模、X 射线晶体学、冷冻电镜
+
+### 13. The Mac1 ADP-ribosylhydrolase is a therapeutic target for SARS-CoV-2
+
+- **作者**：Rahul K. Suryawanshi, Priyadarshini Jaishankar, Galen J. Correy, et al.
+- **期刊 / 年份**：eLife, 2025, 14: RP103484
+- **DOI**：https://doi.org/10.7554/eLife.103484.3
+- **免费全文**：https://elifesciences.org/articles/103484
+- **许可**：CC BY 4.0（以文章页声明为准）
+- **关键词**：病毒蛋白、ADP-核糖水解酶、结构指导药物设计、抗病毒
+
+### 14. Structural characterization of the YbbAP-TesA ABC transporter identifies it as a lipid hydrolase complex that extracts hydrophobic compounds from the bacterial inner membrane
+
+- **作者**：Mathew B. L. McAndrew, Joseph Cook, Andrew Gill, et al.
+- **期刊 / 年份**：PLOS Biology, 2025, 23(11): e3003427
+- **DOI**：https://doi.org/10.1371/journal.pbio.3003427
+- **免费全文**：https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003427
+- **许可**：CC BY 4.0
+- **关键词**：膜蛋白、ABC 转运体、脂质水解、结构生物学
+
+### 15. Ancestral [Fe-S] biogenesis system SMS has a unique mechanism of cluster assembly and sulfur utilization
+
+- **作者**：Maxime Dussouchaud, Mariel Martinez-Carranza, Pierre-Sébastien Garcia, et al.
+- **期刊 / 年份**：PLOS Biology, 2025, 23(6): e3003223
+- **DOI**：https://doi.org/10.1371/journal.pbio.3003223
+- **免费全文**：https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003223
+- **许可**：CC BY 4.0
+- **关键词**：铁硫簇、蛋白辅因子、祖先蛋白、簇装配机制
+
+### 16. Dynamic Allostery: Evolution's Double-Edged Sword in Protein Function and Disease
+
+- **作者**：Paul Campitelli, I. Can Kazan, Sean Hamilton, et al.
+- **期刊 / 年份**：Journal of Molecular Biology, 2025, 437(20): 169175
+- **DOI**：https://doi.org/10.1016/j.jmb.2025.169175
+- **免费全文**：https://pmc.ncbi.nlm.nih.gov/articles/PMC12341636/
+- **许可**：开放获取，具体条款以文章页为准
+- **关键词**：动态别构、蛋白质进化、分子动力学、疾病突变
+
+### 17. PDZ-directed substrate recruitment is the primary determinant of specific 4E-BP1 dephosphorylation by PP1-Neurabin
+
+- **作者**：Roman O. Fedoryshchak, Karim El-Bouri, Dhira Joshi, et al.
+- **期刊 / 年份**：eLife, 2025, 13: RP103403
+- **DOI**：https://doi.org/10.7554/eLife.103403
+- **免费全文**：https://pmc.ncbi.nlm.nih.gov/articles/PMC12185105/
+- **许可**：CC BY 4.0（以文章页声明为准）
+- **关键词**：蛋白磷酸酶、PDZ 结构域、底物特异性、去磷酸化
+
+### 18. Transforming a fragile protein helix into an ultrastable scaffold via a hierarchical AI and chemistry framework
+
+- **作者**：Jun Qiu, Guojin Tang, Tianfu Feng, et al.
+- **期刊 / 年份**：eLife, 2026, 15: RP109753
+- **DOI**：https://doi.org/10.7554/eLife.109753.3
+- **免费全文**：https://elifesciences.org/articles/109753
+- **许可**：CC BY 4.0（以文章页声明为准）
+- **关键词**：AI 蛋白质设计、α 螺旋、超稳定支架、分子动力学
 
 ## 备注
 
