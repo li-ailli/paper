@@ -6,7 +6,7 @@
 
 ## 文件
 
-- `open-access-biology-papers.md`：2025 年开放获取生物学论文清单，按主题分类，含标题、作者、期刊、DOI、全文链接、许可和关键词。
+- `open-access-biology-papers.md`：2025-2026 年开放获取生物学论文清单，按主题分类，含标题、作者、期刊、DOI、全文链接、许可和关键词；已包含蛋白质结构、设计与功能专题。
 - `notes/`（待建）：阅读笔记。
 - `drafts/`（待建）：自己的论文草稿。
 - `figures/`（待建）：图表与补充材料。
@@ -22,4 +22,4 @@
 
 PLOS Biology、eLife、PubMed Central、Communications Biology、Genome Biology、Biology (MDPI) 等开放获取出版平台。
 
-清单整理日期：2026-12-08。
+清单整理日期：2026-12-14。
